@@ -3,21 +3,16 @@
          alt="Waving hand animated gif"
          height="45"
          width="45" /><br/>
-         I'm Nithin Valiyaveedu</h1>
-         <!-- Contribution Snake -->
-         
-<!-- <p align="center"> -->
-<!--   <img src="https://raw.githubusercontent.com/Nithin-Valiyaveedu/git-display/master/download.svg" alt="Contribution Snake" /> -->
-<!-- </p> -->
+         I'm nithval</h1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithin-Valiyaveedu/Nithin-Valiyaveedu/refs/heads/github-breakout/images/breakout-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nithin-Valiyaveedu/Nithin-Valiyaveedu/refs/heads/github-breakout/images/breakout-light.svg">
-  <img alt="Breakout Game" src="https://raw.githubusercontent.com/Nithin-Valiyaveedu/Nithin-Valiyaveedu/refs/heads/github-breakout/images/breakout-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nithval/nithval/refs/heads/github-breakout/images/breakout-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nithval/nithval/refs/heads/github-breakout/images/breakout-light.svg">
+  <img alt="Breakout Game" src="https://raw.githubusercontent.com/nithval/nithval/refs/heads/github-breakout/images/breakout-light.svg">
 </picture>
 
 <h3 align="center">
-  AI (Agentic Engineer) @ Mercanis - An AI Procurement Startup
+  AI Engineer building agentic systems
 </h3>
 
 ---
@@ -31,9 +26,6 @@
 </p>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/nithin-valiyaveedu/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn logo" />
-  </a>
   <a href="https://x.com/nithval" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Twitter logo" />
   </a>
